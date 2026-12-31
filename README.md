@@ -2,10 +2,12 @@
 
 A portfolio demo for route optimization: add stops, see them on a map, and optimize the visiting order via a separately-deployed backend.
 
+**Live demo:** https://route-optimizer-web-vernando.vercel.app (click "Try a sample route in Paris", then "Optimize Route")
+
 - **Map**: Leaflet + OpenStreetMap tiles (no API key required)
 - **Geocoding**: free Nominatim API for address search
 - **Routing visualization**: free OSRM public API for road-following polylines
-- **Backend**: a separate Python + OR-Tools API (not part of this repo) that returns the optimized stop order
+- **Backend**: a separate Python + OR-Tools API ([route-optimizer-api](https://github.com/vcagie/route-optimizer-api)) that returns the optimized stop order
 
 ## Features
 
